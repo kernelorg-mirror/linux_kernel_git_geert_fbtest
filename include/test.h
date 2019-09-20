@@ -66,6 +66,7 @@ extern const struct test test009;
 extern const struct test test010;
 extern const struct test test011;
 extern const struct test test012;
+extern const struct test test013;
 
 
     /*

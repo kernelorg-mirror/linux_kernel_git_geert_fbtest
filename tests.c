@@ -32,6 +32,7 @@ static const struct test *all_tests[] = {
     &test010,
     &test011,
     &test012,
+    &test013,
     NULL
 };
 
