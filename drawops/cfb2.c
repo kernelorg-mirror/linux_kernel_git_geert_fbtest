@@ -39,7 +39,7 @@ static void cfb2_setpixel(u32 x, u32 y, pixel_t pixel)
 
 static pixel_t cfb2_getpixel(u32 x, u32 y)
 {
-    return (screen[y*screen_width+x/4] >> (2*(3- (x & 3)))) & 15;
+    return (screen[y*screen_width+x/4] >> (2*(3- (x & 3)))) & 3;
 }
 
 const struct drawops cfb2_drawops = {
