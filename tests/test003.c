@@ -29,7 +29,7 @@ static enum test_res test003_func(void)
 	clut[i] = clut_console[i];
     clut_update();
     for (i = 1, x0 = 0; i <= 16; i++, x0 = x1) {
-	pixel = idx_pixel[i];
+	pixel = idx_pixel[i-1];
 	x1 = i*fb_var.xres/16;
 	fill_rect(x0, 0, x1-x0, fb_var.yres, pixel);
     }
