@@ -125,6 +125,9 @@ void Fatal(const char *fmt, ...)
 
 void wait_for_key(int timeout)
 {
+    if (Opt_Export)
+	    return;
+
     /* FIXME: no keypress handling yet */
     sleep(2);
 }
@@ -137,6 +140,9 @@ void wait_for_key(int timeout)
 void wait_ms(int ms)
 {
     struct timespec req;
+
+    if (Opt_Export)
+	    return;
 
     req.tv_sec = ms/1000;
     req.tv_nsec = (ms % 1000)*1000000;
